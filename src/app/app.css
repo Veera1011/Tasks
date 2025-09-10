@@ -1,0 +1,16 @@
+.nav{
+    display: flex;
+    gap: 20px;
+    background-color: lightsalmon;
+}
+
+.ac{
+    margin: 10px;
+    padding: 5px;
+    
+    background-color: rgb(172, 182, 207);
+    text-decoration: none;
+    color: brown;
+    border-radius: 10px;
+}
+

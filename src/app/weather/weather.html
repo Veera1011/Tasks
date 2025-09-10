@@ -1,0 +1,18 @@
+<div class="container">
+
+  <div>
+    <input type="text" [(ngModel)]="city" placeholder="Enter city" />
+    <button (click)="getWeather()">Get Weather</button>
+
+    <div *ngIf="error" style="color:red; margin-top:10px;">
+      {{ error }}
+    </div>
+
+    <div *ngIf="weather" class="details">
+      <h3>{{ weather.name }}</h3>
+      <p>Temperature: {{ weather.main.temp }} Celcius</p>
+      <p>Condition: {{ weather.weather[0].description }}</p>
+    </div>
+  </div>
+
+</div>
