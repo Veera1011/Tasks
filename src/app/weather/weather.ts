@@ -14,6 +14,7 @@ error: string='';
 
 constructor(private weatherservice:Weatherservice){}
 
+
 getWeather(){
   if(!this.city){
     this.error="enter city";

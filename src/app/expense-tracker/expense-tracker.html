@@ -1,0 +1,30 @@
+
+<h1>Expense Tracker</h1>
+
+<form [ngClass]="{'form':d}"    (ngSubmit)="addexpense()">
+    <input type="text" name="title" [(ngModel)]="title" placeholder="Enter What Expense You Spend">
+    <input type="number" name="amount" [(ngModel)]="amount" placeholder="Enter Amount Spend">
+    <button type="submit">Add Expense</button>
+</form>
+
+
+<h1>Expense List</h1>
+<ul>
+   <li *ngFor="let exp of expe; let i = index;let eve=even;let ad=odd;let f=first;let l=last"
+      [ngClass]="{
+        'high-expense': exp.amount > 5000,
+        'low-expense':exp.amount <100,
+        'eve':eve,
+        'o':ad,
+        'l':l,
+        'f':f
+      }"
+      [ngStyle]="{
+        'font-size': exp.amount > 2000 ? '20px' : '14px',
+        'font-weight': exp.amount > 5000 ? 'bold' : 'normal'
+      }" [appExpenseDirective]="exp.amount">
+{{exp.title}} - {{exp.amount}}
+ <button (click)="deleteexpense(i)">Delete Expense</button>
+    </li>
+    <p *ngIf="">No Expenses Yet</p>
+</ul>

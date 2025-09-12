@@ -12,12 +12,19 @@ import { Weather } from './weather/weather';
 import { RouterLink } from '@angular/router';
 import { provideHttpClient } from '@angular/common/http';
 
+import { TODO } from './todo/todo';
+import { ExpenseTracker } from './expense-tracker/expense-tracker';
+import { ExpenseDirective } from './directives/expense-directive';
+
 
 @NgModule({
   declarations: [
     App,
     Datetask,
-    Weather
+    Weather,
+    TODO,
+    ExpenseTracker,
+    ExpenseDirective
   ],
   imports: [
     BrowserModule,

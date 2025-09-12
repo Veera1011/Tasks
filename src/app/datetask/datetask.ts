@@ -22,8 +22,11 @@ export class Datetask {
 
     this.dateForm.get('startDate')?.valueChanges.subscribe((start: Date) => {
       if (start) {
+        
         const end = new Date(start);
+        console.log(end)
         end.setDate(end.getDate() + 30);
+        console.log(end)
         this.dateForm.get('endDate')?.setValue(end);
       }
     });
